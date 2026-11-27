@@ -3,17 +3,14 @@
 // Runs before first paint so the correct theme is on <html> immediately and
 // there is no flash of the wrong palette.
 //
-// Dark is the brand default: it matches the fintech positioning and the trading
-// demo. A visitor's explicit choice via the header toggle is remembered and
-// always wins. (Swap the fallback for a prefers-color-scheme check if you'd
-// rather follow the visitor's OS setting instead.)
+// Light is the brand default. A visitor's explicit theme selection takes precedence.
 const themeScript = `
 (function(){try{
   var s=localStorage.getItem('ms-theme');
-  var t=(s==='light'||s==='dark')?s:'dark';
+  var t=(s==='light'||s==='dark')?s:'light';
   document.documentElement.dataset.theme=t;
   document.documentElement.style.colorScheme=t;
-}catch(e){document.documentElement.dataset.theme='dark';}})();
+}catch(e){document.documentElement.dataset.theme='light';}})();
 `.trim()
 
 export default defineNuxtConfig({
@@ -22,6 +19,7 @@ export default defineNuxtConfig({
     "vuetify/styles",
     "@mdi/font/css/materialdesignicons.css",
     "~/assets/css/tokens.css",
+    "~/assets/css/portfolio.css",
   ],
 
   build: {
@@ -30,16 +28,16 @@ export default defineNuxtConfig({
 
   app: {
     head: {
-      title: "Matina Safaei — Fintech Dashboards & Real-Time Data",
-      htmlAttrs: { lang: "en", "data-theme": "dark" },
+      title: "Matina Safaei | Full-Stack Developer & Team Lead",
+      htmlAttrs: { lang: "en", "data-theme": "light" },
       meta: [
         { name: "viewport", content: "width=device-width, initial-scale=1" },
         {
           name: "description",
           content:
-            "Frontend engineer specialising in fintech dashboards and real-time data visualization with Vue.js, Nuxt and TypeScript.",
+            "Matina Safaei is a frontend-focused full-stack developer and team lead building dashboards and real-time interfaces with React, Vue, and TypeScript.",
         },
-        { name: "theme-color", content: "#17100c" },
+        { name: "theme-color", content: "#f7f1e8" },
       ],
       script: [{ innerHTML: themeScript, tagPosition: "head" }],
     },
@@ -67,36 +65,36 @@ export default defineNuxtConfig({
     // top-level `theme` key here was silently ignored.
     vuetifyOptions: {
       theme: {
-        defaultTheme: "portfolioDark",
+        defaultTheme: "portfolioLight",
         themes: {
           portfolioLight: {
             dark: false,
             colors: {
-              background: "#fdf6f0",
-              surface: "#fffaf5",
-              primary: "#7b440d",
-              secondary: "#b57f3d",
+              background: "#f7f1e8",
+              surface: "#fffbf5",
+              primary: "#764627",
+              secondary: "#b78d6b",
               error: "#a92318",
               success: "#1a6f2b",
               warning: "#8a5a00",
-              "on-background": "#2b1c11",
-              "on-surface": "#2b1c11",
-              "on-primary": "#fff8f2",
+              "on-background": "#2d1e16",
+              "on-surface": "#2d1e16",
+              "on-primary": "#fffbf5",
             },
           },
           portfolioDark: {
             dark: true,
             colors: {
-              background: "#17100c",
-              surface: "#211812",
-              primary: "#f0a63c",
-              secondary: "#f7bd68",
+              background: "#1b1410",
+              surface: "#251b15",
+              primary: "#eab98c",
+              secondary: "#f6cfaa",
               error: "#f4776b",
               success: "#4ec77a",
               warning: "#e8b054",
-              "on-background": "#f7efe7",
-              "on-surface": "#f7efe7",
-              "on-primary": "#17100c",
+              "on-background": "#f8eee1",
+              "on-surface": "#f8eee1",
+              "on-primary": "#2e1c11",
             },
           },
         },

@@ -11,87 +11,58 @@
    ========================================================================= */
 
 :root {
-    /* ---- Surfaces ---- */
-    --bg: #fdf6f0;
-    --bg-elev: #fffaf5;
-    --bg-subtle: #f6e8da;
-    --bg-inset: #f1ded0;
-
-    /* ---- Lines ---- */
-    --border: #e4cfb9;
-    --border-strong: #cfae8c;
-    /* Boundaries that identify a control (inputs, checkboxes, outlined
-       buttons) need 3:1 per WCAG 1.4.11; decorative dividers above do not. */
-    --border-control: #9c7248;
-
-    /* ---- Text (all verified >= 4.5:1 on --bg and --bg-elev) ---- */
-    --text: #2b1c11;
-    --text-muted: #5c4029;
-    --text-subtle: #6d5039;
-
-    /* ---- Brand ---- */
-    --accent: #7b440d;
-    --accent-hover: #5e340a;
-    --on-accent: #fff8f2;
-    --accent-soft: #f2e0cd;
-    --accent-line: #b57f3d;
-
-    /* ---- Market semantics ---- */
-    --up: #1a6f2b;
-    --down: #a92318;
-    --warn: #8a5a00;
-
-    /* ---- Focus ---- */
-    --ring: #7b440d;
-
-    /* ---- Elevation ---- */
-    --shadow-sm: 0 1px 2px rgba(74, 47, 24, 0.08);
-    --shadow: 0 4px 12px rgba(74, 47, 24, 0.10);
-    --shadow-lg: 0 16px 32px rgba(74, 47, 24, 0.14);
-
-    /* ---- Hero atmosphere (Vanta) ---- */
-    --vanta-line: 0xd9bfa6;
-    --vanta-bg: 0xfdf6f0;
-
+    --bg: #f7f1e8;
+    --bg-elev: #fffbf5;
+    --bg-subtle: #efe5d8;
+    --bg-inset: #e7d8c9;
+    --border: #dfd0c0;
+    --border-strong: #c7b3a0;
+    --border-control: #987a62;
+    --text: #2d1e16;
+    --text-muted: #5f4839;
+    --text-subtle: #725846;
+    --accent: #764627;
+    --accent-hover: #5c3520;
+    --on-accent: #fffaf4;
+    --accent-soft: #edddcc;
+    --accent-line: #b78d6b;
+    --up: #176338;
+    --down: #a92334;
+    --warn: #795000;
+    --ring: #764627;
+    --shadow-sm: 0 1px 2px #34201310;
+    --shadow: 0 4px 12px #34201314;
+    --shadow-lg: 0 16px 32px #3420131f;
+    --vanta-line: 0xa5836d;
+    --vanta-bg: 0xf7f1e8;
     color-scheme: light;
 }
 
 [data-theme="dark"] {
-    /* Dark roast: the same coffee identity as the light theme, inverted.
-       Warm near-black browns rather than slate, with a caramel accent. */
-    --bg: #17100c;
-    --bg-elev: #211812;
-    --bg-subtle: #2b2019;
-    --bg-inset: #372a20;
-
-    --border: #3a2b21;
-    --border-strong: #4d3a2c;
-    --border-control: #997457;
-
-    --text: #f7efe7;
-    --text-muted: #d3bfab;
-    --text-subtle: #bda98f;
-
-    --accent: #f0a63c;
-    --accent-hover: #f7bd68;
-    --on-accent: #17100c;
-    --accent-soft: rgba(240, 166, 60, 0.14);
-    --accent-line: #f0a63c;
-
-    /* Market semantics stay legible but warm-leaning. */
-    --up: #4ec77a;
-    --down: #f4776b;
-    --warn: #e8b054;
-
-    --ring: #f0a63c;
-
-    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.45);
-    --shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
-    --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.6);
-
-    --vanta-line: 0x3a2b21;
-    --vanta-bg: 0x17100c;
-
+    --bg: #1b1410;
+    --bg-elev: #251b15;
+    --bg-subtle: #30231b;
+    --bg-inset: #3a2b21;
+    --border: #443226;
+    --border-strong: #664e3c;
+    --border-control: #a58266;
+    --text: #f8eee1;
+    --text-muted: #dbc6b4;
+    --text-subtle: #c7ad97;
+    --accent: #eab98c;
+    --accent-hover: #f6cfaa;
+    --on-accent: #2e1c11;
+    --accent-soft: #3f2d21;
+    --accent-line: #aa8060;
+    --up: #7ee6a5;
+    --down: #ff969b;
+    --warn: #f6ce81;
+    --ring: #eab98c;
+    --shadow-sm: 0 1px 2px #0005;
+    --shadow: 0 4px 14px #0008;
+    --shadow-lg: 0 18px 40px #0009;
+    --vanta-line: 0x8c684f;
+    --vanta-bg: 0x1b1410;
     color-scheme: dark;
 }
 

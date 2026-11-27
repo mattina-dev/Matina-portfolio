@@ -9,7 +9,7 @@ const STORAGE_KEY = 'ms-theme'
  * observe the same value. Initialised to the same default the inline script in
  * nuxt.config uses, so server markup and first client paint agree.
  */
-const current = ref<ThemeName>('dark')
+const current = ref<ThemeName>('light')
 let bound = false
 
 function apply(theme: ThemeName): void {
@@ -24,7 +24,7 @@ export function useColorTheme() {
     // The inline script already resolved and applied the theme before paint;
     // read it back rather than recomputing and risking a mismatch.
     const applied = document.documentElement.dataset.theme
-    current.value = applied === 'light' ? 'light' : 'dark'
+    current.value = applied === 'dark' ? 'dark' : 'light'
   })
 
   function setTheme(theme: ThemeName): void {
